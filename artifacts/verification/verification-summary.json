@@ -1,0 +1,51 @@
+{
+  "version": "1.0.0-debug",
+  "language": "Java",
+  "minSdk": 26,
+  "targetSdk": 35,
+  "apk_sha256": "a02aebaf4c310ba612919bf8939a4f1fbfe149e2afedeb1bf1a75c6bab9ec1cc",
+  "unit_tests": {
+    "tests": "12",
+    "failures": "0",
+    "errors": "0",
+    "time": "0.941"
+  },
+  "android16_api": 36,
+  "android16_ui_checks": {
+    "results.json": [
+      "主界面可启动",
+      "点击强拍切换为中拍",
+      "320 BPM 八等分可启动",
+      "切后台后仍为前台播放服务",
+      "停止后播放按钮恢复",
+      "6/8 默认大拍与自然三等分",
+      "6/8 大拍 60 等价转换为慢练 180",
+      "高速人声出现保护选择",
+      "练习预设写入 Room 并刷新",
+      "进程重启后恢复拍号和速度"
+    ],
+    "extra-results.json": [
+      "长按静音独立于三档强弱",
+      "自定义 7/8 的 2+2+3 重音正确",
+      "木鱼音色可播放",
+      "离线中文报数可启动",
+      "模拟器熄屏后服务保持前台播放",
+      "通知随实际生效 BPM 更新"
+    ],
+    "preview-results.json": [
+      "电子滴答试听后应用保持运行",
+      "木鱼试听后应用保持运行",
+      "中文报数试听后应用保持运行",
+      "机械节拍器试听后应用保持运行",
+      "鼓边试听后应用保持运行"
+    ],
+    "layout-results.json": [
+      "360x640dp 小屏滚动后能开始播放",
+      "放大字体后仍可打开设置",
+      "横屏滚动后仍可开始播放"
+    ]
+  },
+  "audio_validation": "production PCM renderer; 30-minute offline sequence; real-device acoustics pending",
+  "physical_android16_speaker_verified": false,
+  "physical_bluetooth_verified": false
+}

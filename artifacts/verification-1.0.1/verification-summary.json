@@ -1,0 +1,37 @@
+{
+  "version": "1.0.1-debug",
+  "language": "Java",
+  "minSdk": 26,
+  "targetSdk": 35,
+  "apk_sha256": "d55193297be85f75bf314bfb9b73f0bda2bd6420e7c8a2275587befad189a480",
+  "unit_tests": {
+    "tests": "14",
+    "failures": "0",
+    "errors": "0",
+    "time": "1.057"
+  },
+  "android16_api": 36,
+  "android16_incremental_english_checks": [
+    "覆盖安装为 1.0.1，未清除应用数据",
+    "旧版中文音色设置保留",
+    "旧版 Room 预设仍可读",
+    "英文音色可独立选择",
+    "英文三档试听后面板可继续操作",
+    "英文报数 AudioTrack 播放可启动",
+    "英文练习可保存到 Room",
+    "进程重启后恢复英文音色",
+    "英文高速报数提示保护",
+    "英文高速自动短音可播放",
+    "英文预设恢复语言与 90 BPM",
+    "切回中文报数仍可播放",
+    "英文流程未产生崩溃日志"
+  ],
+  "previous_version_full_qa": "1.0.0: artifacts/qa-android16 (not rerun for 1.0.1)",
+  "bundled_speech": {
+    "Chinese": 32,
+    "English": 32
+  },
+  "audio_validation": "production PCM renderer; 30-minute offline sequence; real-device acoustics pending",
+  "physical_android16_speaker_verified": false,
+  "physical_bluetooth_verified": false
+}

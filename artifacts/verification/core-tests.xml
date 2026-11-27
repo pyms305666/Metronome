@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.practice.metronome.CoreTest" tests="12" skipped="0" failures="0" errors="0" timestamp="2026-10-17T02:38:52" hostname="ACCELERATOR" time="0.941">
+  <properties/>
+  <testcase name="speechConflictsAreDetectedAndTapRejectsOutliers" classname="com.practice.metronome.CoreTest" time="0.003"/>
+  <testcase name="oneBpmAndFastestPatternAreSupported" classname="com.practice.metronome.CoreTest" time="0.042"/>
+  <testcase name="mutedBeatRemovesMainAndSubdivision" classname="com.practice.metronome.CoreTest" time="0.002"/>
+  <testcase name="voiceToFastElectronicDoesNotPrematurelySpeedOldSpeech" classname="com.practice.metronome.CoreTest" time="0.003"/>
+  <testcase name="fractionalFramesDoNotAccumulateIntervalRounding" classname="com.practice.metronome.CoreTest" time="0.855"/>
+  <testcase name="accentEnergyIsClearlySeparated" classname="com.practice.metronome.CoreTest" time="0.002"/>
+  <testcase name="allSixDivisionsHaveExactEventDensity" classname="com.practice.metronome.CoreTest" time="0.025"/>
+  <testcase name="invalidMeterCannotAllocateHugeArraysOrIndexOutsideGroups" classname="com.practice.metronome.CoreTest" time="0.001"/>
+  <testcase name="validatesBoundsAndCopiesArrays" classname="com.practice.metronome.CoreTest" time="0.001"/>
+  <testcase name="tempoChangesAtBeatAndPatternAtBar" classname="com.practice.metronome.CoreTest" time="0.002"/>
+  <testcase name="sixEightHasTwoDistinctCountingModes" classname="com.practice.metronome.CoreTest" time="0.001"/>
+  <testcase name="countInIsExactlyOneBarAndDoesNotRepeat" classname="com.practice.metronome.CoreTest" time="0.003"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

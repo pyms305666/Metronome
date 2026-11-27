@@ -1,0 +1,12 @@
+.gradle/
+**/build/
+local.properties
+.tools/
+*.jks
+*.keystore
+*.apk
+artifacts/*.zip
+artifacts/qa*/*.xml
+artifacts/qa*/*.log
+**/__pycache__/
+*.pyc

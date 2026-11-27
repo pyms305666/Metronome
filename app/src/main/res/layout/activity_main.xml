@@ -1,0 +1,73 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/root" android:layout_width="match_parent" android:layout_height="match_parent"
+    android:fillViewport="true" android:clipToPadding="true">
+        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:orientation="vertical" android:paddingHorizontal="22dp" android:paddingTop="12dp" android:paddingBottom="16dp">
+            <LinearLayout android:layout_width="match_parent" android:layout_height="44dp" android:gravity="center_vertical">
+                <TextView android:layout_width="0dp" android:layout_weight="1" android:layout_height="wrap_content"
+                    android:text="@string/app_title" android:textColor="#4E639E" android:textSize="19sp" android:fontFamily="sans-serif-medium"/>
+                <TextView android:id="@+id/presetButton" android:layout_width="wrap_content" android:layout_height="match_parent"
+                    android:gravity="center" android:paddingHorizontal="12dp" android:text="@string/presets" android:textSize="13sp"
+                    android:textColor="#64719A" android:background="?attr/selectableItemBackground" android:clickable="true" android:focusable="true"/>
+            </LinearLayout>
+            <LinearLayout android:layout_width="match_parent" android:layout_height="354dp" android:layout_marginTop="8dp"
+                android:background="@drawable/card_surface" android:elevation="2dp" android:padding="18dp" android:orientation="vertical">
+                <com.practice.metronome.ui.BeatBarsView android:id="@+id/beatBars"
+                    android:layout_width="match_parent" android:layout_height="0dp" android:layout_weight="1"/>
+                <TextView android:layout_width="match_parent" android:layout_height="wrap_content"
+                    android:text="@string/beat_edit_hint" android:textColor="#83869B" android:textSize="11sp"
+                    android:gravity="center" android:layout_marginTop="8dp"/>
+                <LinearLayout android:layout_width="match_parent" android:layout_height="56dp" android:layout_marginTop="10dp" android:gravity="center_vertical">
+                    <TextView android:id="@+id/meterButton" android:layout_width="0dp" android:layout_weight="1" android:layout_height="match_parent"
+                        android:text="@string/meter_default" android:gravity="center_vertical" android:textColor="#4E639E" android:textSize="21sp"
+                        android:maxLines="2" android:autoSizeTextType="uniform" android:autoSizeMinTextSize="14sp" android:autoSizeMaxTextSize="21sp"
+                        android:background="?attr/selectableItemBackground" android:clickable="true" android:focusable="true"/>
+                    <TextView android:id="@+id/divisionButton" android:layout_width="0dp" android:layout_weight="1" android:layout_height="48dp"
+                        android:paddingHorizontal="14dp" android:gravity="center" android:text="@string/division_default"
+                        android:maxLines="2" android:autoSizeTextType="uniform" android:autoSizeMinTextSize="11sp" android:autoSizeMaxTextSize="14sp"
+                        android:textColor="#4E639E" android:textSize="14sp" android:background="@drawable/play_button"
+                        android:clickable="true" android:focusable="true"/>
+                </LinearLayout>
+            </LinearLayout>
+            <TextView android:id="@+id/status" android:layout_width="match_parent" android:layout_height="40dp"
+                android:gravity="center" android:text="@string/ready" android:textColor="#7D829D" android:textSize="12sp" android:accessibilityLiveRegion="polite"/>
+            <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="4dp"
+                android:gravity="center" android:text="@string/bpm_label" android:textColor="#69749A" android:textSize="13sp"/>
+            <LinearLayout android:layout_width="match_parent" android:layout_height="112dp" android:gravity="center_vertical">
+                <TextView android:id="@+id/minus" android:layout_width="52dp" android:layout_height="52dp"
+                    android:background="@drawable/round_button" android:gravity="center" android:text="@string/minus_symbol" android:textSize="35sp"
+                    android:textColor="#4A5375" android:contentDescription="@string/decrease_tempo" android:clickable="true" android:focusable="true"/>
+                <TextView android:id="@+id/bpm" android:layout_width="0dp" android:layout_weight="1" android:layout_height="match_parent"
+                    android:gravity="center" android:text="@string/default_bpm" android:textSize="82sp" android:fontFamily="sans-serif-light"
+                    android:textColor="#242531" android:contentDescription="@string/edit_tempo" android:clickable="true" android:focusable="true"/>
+                <TextView android:id="@+id/plus" android:layout_width="52dp" android:layout_height="52dp"
+                    android:background="@drawable/round_button" android:gravity="center" android:text="@string/plus_symbol" android:textSize="35sp"
+                    android:textColor="#4A5375" android:contentDescription="@string/increase_tempo" android:clickable="true" android:focusable="true"/>
+            </LinearLayout>
+            <SeekBar android:id="@+id/bpmSlider" android:layout_width="match_parent" android:layout_height="42dp"
+                android:max="319" android:progress="119" android:progressTint="#4E639E" android:progressBackgroundTint="#E1DFF5"
+                android:progressDrawable="@drawable/bpm_track" android:thumb="@drawable/bpm_thumb" android:splitTrack="false"
+                android:minHeight="12dp" android:maxHeight="12dp" android:thumbTint="#4E639E" android:contentDescription="@string/tempo_slider_description"/>
+            <TextView android:id="@+id/unit" android:layout_width="match_parent" android:layout_height="wrap_content"
+                android:gravity="center" android:text="@string/beat_unit_default" android:textColor="#707898" android:textSize="13sp"/>
+            <TextView android:id="@+id/soundButton" android:layout_width="wrap_content" android:layout_height="44dp"
+                android:layout_gravity="center_horizontal" android:layout_marginTop="12dp" android:paddingHorizontal="20dp"
+                android:gravity="center" android:text="@string/sound_default" android:textColor="#687399" android:textSize="13sp"
+                android:background="?attr/selectableItemBackground" android:clickable="true" android:focusable="true"/>
+            <Space android:layout_width="1dp" android:layout_height="0dp" android:layout_weight="1" android:minHeight="18dp"/>
+            <LinearLayout android:layout_width="match_parent" android:layout_height="94dp" android:layout_marginTop="16dp" android:gravity="center_vertical">
+                <TextView android:id="@+id/settingsButton" android:layout_width="56dp" android:layout_height="56dp"
+                    android:gravity="center" android:text="@string/settings_symbol" android:textSize="30sp" android:textColor="#30313B"
+                    android:contentDescription="@string/settings" android:background="?attr/selectableItemBackgroundBorderless" android:clickable="true" android:focusable="true"/>
+                <Space android:layout_width="0dp" android:layout_weight="1" android:layout_height="1dp"/>
+                <TextView android:id="@+id/playButton" android:layout_width="82dp" android:layout_height="82dp"
+                    android:background="@drawable/play_button" android:gravity="center" android:text="@string/play_symbol" android:textSize="32sp"
+                    android:textColor="#3F548F" android:elevation="5dp" android:contentDescription="@string/start_playback" android:clickable="true" android:focusable="true"/>
+                <Space android:layout_width="0dp" android:layout_weight="1" android:layout_height="1dp"/>
+                <TextView android:id="@+id/tapButton" android:layout_width="56dp" android:layout_height="56dp"
+                    android:gravity="center" android:text="@string/tap_label" android:textSize="15sp" android:textStyle="bold"
+                    android:textColor="#30313B" android:contentDescription="@string/tap_tempo_description" android:background="?attr/selectableItemBackgroundBorderless" android:clickable="true" android:focusable="true"/>
+            </LinearLayout>
+        </LinearLayout>
+</ScrollView>

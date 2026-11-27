@@ -1,0 +1,13 @@
+<resources>
+    <style name="Theme.Practice" parent="Theme.MaterialComponents.Light.NoActionBar">
+        <item name="colorPrimary">#4E639E</item>
+        <item name="colorPrimaryVariant">#3F5187</item>
+        <item name="colorSecondary">#4E639E</item>
+        <item name="android:fontFamily">sans</item>
+        <item name="android:windowLightStatusBar">true</item>
+        <item name="android:statusBarColor">#F9F8FE</item>
+        <item name="android:navigationBarColor">#F9F8FE</item>
+        <item name="android:windowLightNavigationBar">true</item>
+        <item name="android:windowBackground">#F9F8FE</item>
+    </style>
+</resources>

@@ -1,0 +1,31 @@
+<resources>
+    <string name="app_title">律动</string>
+    <string name="presets">练习预设</string>
+    <string name="beat_edit_hint">点击调强弱 · 长按静音</string>
+    <string name="meter_default">4/4 拍</string>
+    <string name="division_default">♩  一拍一响</string>
+    <string name="ready">准备就绪</string>
+    <string name="bpm_label">B P M</string>
+    <string name="minus_symbol">−</string>
+    <string name="decrease_tempo">减速</string>
+    <string name="default_bpm">120</string>
+    <string name="edit_tempo">输入 BPM</string>
+    <string name="plus_symbol">+</string>
+    <string name="increase_tempo">加速</string>
+    <string name="tempo_slider_description">速度，1 到 320 BPM</string>
+    <string name="beat_unit_default">四分音符 = 120</string>
+    <string name="sound_default">音色 · 电子滴答  ›</string>
+    <string name="settings_symbol">⚙</string>
+    <string name="settings">设置</string>
+    <string name="play_symbol">▶</string>
+    <string name="start_playback">开始播放</string>
+    <string name="tap_label">TAP</string>
+    <string name="tap_tempo_description">点击测速</string>
+    <string name="app_name">律动节拍器</string>
+    <string name="unit_format">%1$s = %2$d</string>
+    <string name="meter_format">%1$s 拍%2$s</string>
+    <string name="division_format">♩  %1$s</string>
+    <string name="sound_format">音色 · %1$s  ›</string>
+    <string name="preset_label_format">%1$s  ›</string>
+    <string name="volume_percent_format">%1$s · %2$d%%</string>
+</resources>

@@ -1,0 +1,52 @@
+ACTIVITY MANAGER SERVICES (dumpsys activity services)
+  User 0 active services:
+  * ServiceRecord{5e9d9ac u0 com.practice.metronome/.service.MetronomeService c:com.practice.metronome}
+    intent={cmp=com.practice.metronome/.service.MetronomeService}
+    packageName=com.practice.metronome
+    processName=com.practice.metronome
+    targetSdkVersion=35
+    baseDir=/data/app/~~z8uRnAeTKuRrBSAEz0kBNA==/com.practice.metronome-wTluCFqhvNEy5hEDpXttcQ==/base.apk
+    dataDir=/data/user/0/com.practice.metronome
+    app=ProcessRecord{e6a5f88 5996:com.practice.metronome/u0a209}
+    useNewWiuLogic_forCapabilities()=true
+    useNewWiuLogic_forStart()=true
+    useNewBfslLogic()=true
+    mAllowWiu_noBinding=PROC_STATE_TOP
+    mAllowWiu_inBindService=DENIED
+    mAllowWiu_byBindings=DENIED
+    getFgsAllowWiu_legacy=PROC_STATE_TOP
+    getFgsAllowWiu_new=PROC_STATE_TOP
+    getFgsAllowWiu_forStart=PROC_STATE_TOP
+    getFgsAllowWiu_forCapabilities=PROC_STATE_TOP
+    allowUiJobScheduling=false
+    recentCallingPackage=com.practice.metronome
+    recentCallingUid=10209
+    mAllowStart_noBinding=PROC_STATE_TOP
+    mAllowStart_inBindService=DENIED
+    mAllowStart_byBindings=DENIED
+    getFgsAllowStart_legacy=PROC_STATE_TOP
+    getFgsAllowStart_new=PROC_STATE_TOP
+    getFgsAllowStart=PROC_STATE_TOP
+    startForegroundCount=1
+    infoAllowStartForeground=[callingPackage: com.practice.metronome; callingUid: 10209; uidState: TOP ; uidBFSL: [BFSL]; intent: Intent { cmp=com.practice.metronome/.service.MetronomeService }; code:PROC_STATE_TOP; tempAllowListReason:<null>; targetSdkVersion:35; callerTargetSdkVersion:35; startForegroundCount:0; bindFromPackage:null: isBindService:false]; startForegroundDelayMs:22382
+    isForeground=true foregroundId=10 types=0x00000002 foregroundNoti=Notification(channel=practice_playback shortcut=null contentView=null vibrate=null sound=null defaults=0 flags=ONGOING_EVENT|ONLY_ALERT_ONCE|NO_CLEAR|FOREGROUND_SERVICE|NO_DISMISS color=0x00000000 category=transport actions=1 vis=PRIVATE)
+    createTime=-29s975ms startingBgTimeout=--
+    lastActivity=-7s616ms restartTime=-29s975ms createdFromFg=true
+    startRequested=true delayedStop=false stopIfKilled=true callStart=true lastStartId=1
+ startCommandResult=2
+    Bindings:
+    * IntentBindRecord{5a441 CREATE}:
+      intent={cmp=com.practice.metronome/.service.MetronomeService}
+      binder=android.os.BinderProxy@5b8ede6
+      requested=true received=true hasBound=true doRebind=false
+      * Client AppBindRecord{e1d8f27 ProcessRecord{e6a5f88 5996:com.practice.metronome/u0a209}}
+        Per-process Connections:
+          ConnectionRecord{1d76b5f u0 CR com.practice.metronome/.service.MetronomeService:@fac37fe flags=0x1}
+    All Connections:
+      ConnectionRecord{1d76b5f u0 CR com.practice.metronome/.service.MetronomeService:@fac37fe flags=0x1}
+
+  Connection bindings to services:
+  * ConnectionRecord{1d76b5f u0 CR com.practice.metronome/.service.MetronomeService:@fac37fe flags=0x1}
+    binding=AppBindRecord{e1d8f27 com.practice.metronome/.service.MetronomeService:com.practice.metronome}
+    activity=ActivityRecord{dbd1199 u0 com.practice.metronome/.ui.MainActivity t11}
+    conn=android.os.BinderProxy@fac37fe flags=0x1
